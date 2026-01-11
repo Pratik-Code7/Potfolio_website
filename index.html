@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    <title>
+      Potfolio
+    </title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  
+  <body>
+    <canvas id="meteorCanvas">
+    </canvas>
+    <!-- navbar -->
+    <div class="first">
+      <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-black" style="height: 60px;">
+        <div class="container-fluid">
+          <!-- Toggler button -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false"
+          aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon">
+            </span>
+          </button>
+          <!-- Collapsible content -->
+          <div class="collapse navbar-collapse" id="navbarText">
+            <ul class="navbar-nav mx-auto mb-lg-0 gap-5">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home">
+                  Home
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">
+                  About
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#skill">
+                  Skills
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#project">
+                  Projects
+                </a>
+              </li>
+              <li class="nav-item me-5">
+                <a class="nav-link" href="#contact">
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="container  d-flex" style="color: rgb(255, 255, 255); 
+      min-height: calc(100vh - 60px); 
+      " id="home">
+        <div class="row w-100">
+          <!-- landing page below nav -->
+          <div class="d-flex align-items-center justify-content-center flex-column text-center">
+            <span class="fs-5 headtitle">
+              WELCOME TO MY UNIVERSE
+            </span>
+            <br />
+            <div class="fw-bold mb-3" style="font-size: 5rem; line-height: 1">
+              I'm a
+              <span style="color: hsl(186, 100%, 50%)">
+                Frontend
+              </span>
+              <br />
+              Developer
+            </div>
+            <br />
+            <p class="fs-5 mb-4">
+              Crafting digital experiences that are out of this world. Specializing
+              in
+              <br />
+              modern web applications with stellar designs.
+            </p>
+            <div class="btn d-flex gap-3 mb-2">
+              <button type="button" id="btn" class="btn btn-primary" style="
+              color: black !important;
+              background-color: #00f0ff;
+              border: none;
+              color: white;
+              " onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
+                Get in Touch
+              </button>
+              <button type="button" class="btn btn-primary" style="
+              background-color: transparent;
+              color: #00f0ff;
+              border: 1px solid #00f0ff !important;
+              " onclick="document.getElementById('project').scrollIntoView({ behavior: 'smooth' })">
+                View Work
+              </button>
+            </div>
+            <div class="github p-3 d-flex gap-4" style="color: white">
+              <a href="https://github.com/Pratik-Code7" target="_blank">
+                <i class="ri-github-line">
+                </i>
+              </a>
+              <i class="ri-linkedin-box-fill">
+              </i>
+              <a href="mailto:shakyapratik4@gmail.com">
+                <i class="ri-mail-line">
+                </i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- <hr />
+      -->
+      <!-- Second about me -->
+      <div class="second d-flex flex-column align-items-center justify-content-center margin1"
+      id="about">
+        <div class="fs-5 mb-2 headtitle">
+          ABOUT ME
+        </div>
+        <div class="p-1">
+          <p style="font-size: 3rem; color: white; font-weight: bold">
+            Exploring the Digital
+            <span style="color: #00f0ff">
+              Cosmos
+            </span>
+          </p>
+        </div>
+        <div class="container text-center">
+          <div class="row align-items-center mb-3">
+            <div class="col p-3">
+              <img src="image1.png" style="height:300px;width:300px;" loading="lazy">
+              <div style="color: white; font-weight: bold ; font-size: 1.5rem;">
+                Pratik Shakya
+                <br>
+                <span style="color: #00f0ff; font-weight: 500 ; font-size: 1.1rem;">
+                  Frontend Developer
+                </span>
+              </div>
+            </div>
+            <div class="col">
+              <div style="color: aliceblue; text-align: start" id="abouttxt">
+                I am starting my journey in web development and eager to build creative
+                and interactive web experiences. My focus is on learning and applying HTML,
+                CSS, and JavaScript to craft clean and functional designs.
+                <br />
+                <br />
+                Currently, I am exploring frameworks like Bootstrap and React, and gradually
+                understanding how to make web applications dynamic and responsive. I am
+                committed to improving my skills step by step and building a strong foundation
+                for the future.
+                <br />
+                <br />
+                When I’m not coding, I enjoy experimenting with small projects, learning
+                new technologies, and finding ways to solve problems creatively. I am excited
+                to grow as a developer and contribute to meaningful projects.
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-lg-4">
+              <div class="card ac p-4">
+                <div class="icon">
+                  <i class="fa-solid fa-rocket">
+                  </i>
+                </div>
+                <span>
+                  Fast Delivery
+                </span>
+                <p>
+                  Quick turnaround without compromising quality
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="card ac p-4">
+                <div class="icon">
+                  <i class="fa-regular fa-star">
+                  </i>
+                </div>
+                <span>
+                  Quality First
+                </span>
+                <p>
+                  Pixel-perfect designs with clean code
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="card ac p-4">
+                <div class="icon">
+                  <i class="ri-flashlight-line">
+                  </i>
+                </div>
+                <span>
+                  Modern Tech
+                </span>
+                <p>
+                  Using the latest frameworks and tools
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- <hr />
+      -->
+      <!-- Skills -->
+      <div class="d-flex align-items-center justify-content-center flex-column text-center m-3 margin1"
+      id="skill">
+        <div class="fs-5 mb-2 headtitle">
+          MY ARSENAL
+        </div>
+        <div>
+          <p style="font-size: 3rem; color: white; font-weight: bold">
+            Technical
+            <span style="color: #00f0ff">
+              Skills
+            </span>
+          </p>
+        </div>
+        <div class="row" style="width: 100%" id="scard">
+          <div class="col-12 col-lg-4">
+            <div class="card">
+              <p>
+                Frontend
+              </p>
+              <div class="pname">
+                <span>
+                  HTML
+                </span>
+                <span>
+                  95%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 95%">
+                </div>
+              </div>
+              <div class="pname">
+                <span>
+                  CSS
+                </span>
+                <span>
+                  80%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 80%">
+                </div>
+              </div>
+              <div class="pname">
+                <span>
+                  Bootstrap
+                </span>
+                <span>
+                  70%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 70%">
+                </div>
+              </div>
+              <div class="pname">
+                <span>
+                  Javascript
+                </span>
+                <span>
+                  60%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 60%">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="card">
+              <p>
+                Tech & Cloud
+              </p>
+              <div class="pname">
+                <span>
+                  Git
+                </span>
+                <span>
+                  55%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 55%">
+                </div>
+              </div>
+              <!-- <div class="pname"><span>HTML</span><span>95%</span></div>
+              <div class="pbar">
+              <div class="progress" style="width: 95%"></div>
+              </div> -->
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="card">
+              <p>
+                Backend
+              </p>
+              <div class="pname">
+                <span>
+                  In Process
+                </span>
+                <span>
+                  5%
+                </span>
+              </div>
+              <div class="pbar">
+                <div class="progress" style="width: 5%">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- <hr />
+      -->
+      <!-- Projects -->
+      <div class="d-flex align-items-center justify-content-center flex-column text-center m-3 margin1"
+      id="project">
+        <div class="fs-5 mb-2 headtitle">
+          MY WORK
+        </div>
+        <div>
+          <p style="font-size: 3rem; color: white; font-weight: bold">
+            Featured
+            <span style="color: #00f0ff">
+              Projects
+            </span>
+          </p>
+        </div>
+        <div class="row  mt-3   d-flex g-4" style="width: 100%">
+          <!-- <div class="col-12 col-lg-6">
+          <div class="card"></div> -->
+          <div class="col-12 col-lg-6">
+            <div class="card pcard ">
+              <div class="image">
+                <img src="images/amazon.png" alt="" srcset="" />
+              </div>
+              <div class=" d-flex flex-column align-items-start p-3 bg-black " style="width: 100%; ">
+                <span>
+                  Amazon UI Clone
+                </span>
+                <p>
+                  A responsive calculator web with basic arithmetic & clean UI.
+                </p>
+                <div class="d-flex gap-3">
+                  <span class="desc">
+                    HTML
+                  </span>
+                  <span class="desc">
+                    CSS
+                  </span>
+                  <!-- <span class="desc"> </span> -->
+                </div>
+                <div class="plinks">
+                  <a href="#">
+                    <i class="ri-github-line">
+                    </i>
+                    Code
+                  </a>
+                  <a href="https://pratik-code7.github.io/Amazon-Clone/Amazon/">
+                    <i class="ri-external-link-line">
+                    </i>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="card pcard ">
+              <div class="image">
+                <img src="images/rock.png" alt="" srcset="" />
+              </div>
+              <div class=" d-flex flex-column align-items-start bg-black p-3 text-start"
+              style="width: 100%;">
+                <span>
+                  Rock-Paper-Scissors
+                </span>
+                <p>
+                  A fun interactive Rock-Paper-Scissors game allowing a user to play against
+                  the computer with instant results.
+                </p>
+                <div class="d-flex gap-3">
+                  <span class="desc">
+                    HTML
+                  </span>
+                  <span class="desc">
+                    CSS
+                  </span>
+                  <span class="desc">
+                    JS
+                  </span>
+                </div>
+                <div class="plinks">
+                  <a href="#">
+                    <i class="ri-github-line">
+                    </i>
+                    Code
+                  </a>
+                  <a href="https://pratik-code7.github.io/Rock-Paper-Scissors/">
+                    <i class="ri-external-link-line">
+                    </i>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="card pcard ">
+              <div class="image">
+                <img src="images/todo.png" alt="" srcset="" />
+              </div>
+              <div class=" d-flex flex-column bg-black align-items-start p-3 text-start"
+              style="width: 100%;">
+                <span>
+                  To-Do List
+                </span>
+                <p>
+                  A simple task management app that allows users to add, mark as complete,
+                  and delete tasks dynamically.
+                </p>
+                <div class="d-flex gap-3">
+                  <span class="desc">
+                    HTML
+                  </span>
+                  <span class="desc">
+                    CSS
+                  </span>
+                  <span class="desc">
+                    JS
+                  </span>
+                </div>
+                <div class="plinks">
+                  <a href="#">
+                    <i class="ri-github-line">
+                    </i>
+                    Code
+                  </a>
+                  <a href="https://pratik-code7.github.io/To-Do-List/">
+                    <i class="ri-external-link-line">
+                    </i>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="card pcard ">
+              <div class="image">
+                <img src="images/tic.png" alt="" srcset="" />
+              </div>
+              <div class=" d-flex flex-column align-items-start bg-black p-3 text-start"
+              style="width: 100%;">
+                <span>
+                  Tic-Tac-Toe
+                </span>
+                <p>
+                  Interactive Tic-Tac-Toe game with two-player mode, win detection, and
+                  reset functionality.
+                  <div class="d-flex gap-3">
+                    <span class="desc">
+                      HTML
+                    </span>
+                    <span class="desc">
+                      CSS
+                    </span>
+                    <span class="desc">
+                      JS
+                    </span>
+                  </div>
+                  <div class="plinks">
+                    <a href="#">
+                      <i class="ri-github-line">
+                      </i>
+                      Code
+                    </a>
+                    <a href="https://pratik-code7.github.io/Tic-Tac-Toe/">
+                      <i class="ri-external-link-line">
+                      </i>
+                      Live Demo
+                    </a>
+                  </div>
+              </div>
+            </div>
+          </div>
+          <!-- <hr> -->
+          <!-- Contact -->
+          <div class="d-flex align-items-center justify-content-center flex-column text-center m-3 margin1"
+          id="contact">
+            <div class="fs-5 mb-2 headtitle">
+              GET IN TOUCH
+            </div>
+            <div style="padding-bottom: 30px;">
+              <p style="font-size: 3rem; color: white; font-weight: bold">
+                Let's Create
+                <span style="color: #00f0ff">
+                  Together
+                </span>
+              </p>
+            </div>
+            <div class="container " style="color: white;">
+              <div class="row ">
+                <div class="col-12 col-lg-6">
+                  <div class="h-100 w-100  ">
+                    <!-- <div class="m-4 text-start gap-lg-3 rounded-4 border-4 border-black
+                    card" style="background-color: rgb(132, 137, 145); display: flex !important;"> -->
+                    <div class="m-4 text-start d-flex flex-row align-items-center gap-3 rounded-4 border-4 border-black card"
+                    style="background-color: rgb(88, 88, 88)!important;">
+                      <span class="p-3">
+                        <i class="ri-mail-line">
+                        </i>
+                      </span>
+                      <div>
+                        Email
+                        <br>
+                        <span>
+                          hello@alexstellar.dev
+                        </span>
+                      </div>
+                    </div>
+                    <div class="m-4 text-start d-flex flex-row align-items-center gap-3 rounded-4 border-4 border-black card"
+                    style="background-color: rgb(88, 88, 88)!important;">
+                      <span class="p-3">
+                        <i class="ri-map-pin-line">
+                        </i>
+                      </span>
+                      <div>
+                        Location
+                        <br>
+                        <span>
+                          San Francisco, CA
+                        </span>
+                      </div>
+                    </div>
+                    <div class="m-4 text-start d-flex flex-row align-items-center gap-3 rounded-4 border-4 border-black card p-3"
+                    style="background-color: rgb(88, 88, 88) !important;"><p>
+                      I'm always open to discussing new projects, creative ideas, or opportunities
+                      to be part of your visions. Let's connect and build something amazing together!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <!-- form -->
+                <div class="col-12 col-lg-6 text-start   rounded-4 border-4 border-black"
+                style="background-color: rgb(88, 88, 88);">
+                  <form>
+                    <label for="">
+                      Name
+                    </label>
+                    <br>
+                    <input type="text" placeholder="Your name" required>
+                    <br>
+                    <label for="">
+                      Email
+                    </label>
+                    <br>
+                    <input type="email" placeholder="your@gmail.com" required>
+                    <br>
+                    <label for="">
+                      Message
+                    </label>
+                    <br>
+                    <textarea placeholder="Tell me about your project...">
+                    </textarea>
+                    <button type="submit" class=" rounded-2 ">
+                      <i class="fa-regular fa-paper-plane">
+                      </i>
+                      Send Message
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- <footer><p  >Made by Pratik Shakya</p></footer> -->
+        <footer class="bg-black  mt-5 container">
+          <div class="container py-3">
+            <div class="row align-items-center text-center text-md-start">
+              <!-- Left -->
+              <div class="col-md-4 mb-2 mb-md-0">
+                <p class="mb-0">
+                  Made by
+                  <span>
+                    Pratik Shakya
+                  </span>
+                </p>
+              </div>
+              <!-- Center -->
+              <div class="col-md-4 text-center mb-2 mb-md-0 aa  justify-content-center   d-flex gap-4">
+                <a href="https://github.com/Pratik-Code7" target="_blank">
+                  <i class="ri-github-line">
+                  </i>
+                </a>
+                <i class="ri-linkedin-box-fill">
+                </i>
+                <a href="mailto:shakyapratik4@gmail.com">
+                  <i class="ri-mail-line">
+                  </i>
+                </a>
+              </div>
+              <!-- Right -->
+              <div class="col-md-4 text-md-end">
+                <p class="mb-0">
+                  © 2026 All rights reserved.
+                </p>
+              </div>
+            </div>
+          </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12">
+        </script>
+        <!-- <script src="meteor.js"></script> -->
+        <script src="star.js">
+        </script>
+        <!-- Bootstrap Bundle JS (includes Popper) -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+        </script>
+  </body>
+
+</html>
